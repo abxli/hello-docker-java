@@ -1,0 +1,6 @@
+# Command 1
+docker build -t hello-java-app .
+
+
+# Command 2
+docker run -it hello-java-app
